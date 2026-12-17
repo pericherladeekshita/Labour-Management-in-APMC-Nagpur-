@@ -61,12 +61,7 @@ Conclusion
 The study finds that labourers are essential to the efficient handling and movement of agricultural produce at APMC Nagpur. Although the market has developed infrastructure to support its operations, labour engagement remains largely informal and demand-driven. Seasonal work, uncertain earnings, and the physical nature of manual handling continue to affect workers.
 
 More structured labour records, transparent wage practices, safety measures, skill development, and stronger welfare support could improve both worker well-being and market efficiency.
-Project Structure
-.
-├── README.md
-└── APMC_Report.pdf
-Place the project report PDF in the repository root and name it APMC_Report.pdf to match the structure above.
-Report
+
 The complete academic report contains the literature review, research methodology, findings and suggestions, conclusion, references, data-collection questionnaire, and field-visit observations.
 
 [View the full project report](https://github.com/pericherladeekshita/Labour-Management-in-APMC-Nagpur-/blob/7efd0d4ba1840fa36b405ea8c187d4ae0c86e9e5/APMC%20Report.pdf)
