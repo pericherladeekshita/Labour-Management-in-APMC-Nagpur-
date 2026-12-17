@@ -69,7 +69,7 @@ Place the project report PDF in the repository root and name it APMC_Report.pdf 
 Report
 The complete academic report contains the literature review, research methodology, findings and suggestions, conclusion, references, data-collection questionnaire, and field-visit observations.
 
-[View the full project report](APMC_Report.pdf)
+[View the full project report]([APMC_Report.pdf](https://github.com/pericherladeekshita/Labour-Management-in-APMC-Nagpur-/blob/7efd0d4ba1840fa36b405ea8c187d4ae0c86e9e5/APMC%20Report.pdf)
 Study Details
 Item	Details
 Project title	Labour Management in APMC Nagpur
