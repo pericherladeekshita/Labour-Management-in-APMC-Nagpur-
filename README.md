@@ -69,15 +69,17 @@ Place the project report PDF in the repository root and name it APMC_Report.pdf 
 Report
 The complete academic report contains the literature review, research methodology, findings and suggestions, conclusion, references, data-collection questionnaire, and field-visit observations.
 
-[View the full project report]([APMC_Report.pdf](https://github.com/pericherladeekshita/Labour-Management-in-APMC-Nagpur-/blob/7efd0d4ba1840fa36b405ea8c187d4ae0c86e9e5/APMC%20Report.pdf)
-Study Details
-Item	Details
+[View the full project report](https://github.com/pericherladeekshita/Labour-Management-in-APMC-Nagpur-/blob/7efd0d4ba1840fa36b405ea8c187d4ae0c86e9e5/APMC%20Report.pdf)
+
 Project title	Labour Management in APMC Nagpur
 Institution	Symbiosis Institute of Business Management, Nagpur
 Programme batch	2026–2028
 Study location	APMC Nagpur, Maharashtra
+
 Field visit	16 July 2026
+
 Submission date	17 August 2026
+
 References
 The report draws on literature and publications including:
 - Datt (1989), Wage and Employment Determination in Agricultural Labour Markets in India.
